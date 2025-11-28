@@ -53,8 +53,8 @@ export function Contact() {
                 className="bg-foreground/5 border-foreground/10"
               />
             </div>
-            <div className="text-center pt-2">
-              <Button type="submit" size="lg" className="font-bold tracking-[0.015em] w-full sm:w-auto">
+            <div className="pt-2 text-center">
+              <Button type="submit" size="lg" className="w-full font-bold tracking-[0.015em] sm:w-auto">
                 Send Message
               </Button>
             </div>
