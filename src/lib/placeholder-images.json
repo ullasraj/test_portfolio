@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-alpha",
+      "description": "Abstract geometric shapes for a project management tool.",
+      "imageUrl": "https://images.unsplash.com/photo-1476445704028-a36e0c798192?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMGdlb21ldHJpY3xlbnwwfHx8fDE3NjQzMDIwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract geometric"
+    },
+    {
+      "id": "service-beta",
+      "description": "A modern storefront for an e-commerce platform.",
+      "imageUrl": "https://images.unsplash.com/photo-1544212437-67d59d0d2875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBzdG9yZWZyb250fGVufDB8fHx8MTc2NDMxMTUwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern storefront"
+    },
+    {
+      "id": "platform-gamma",
+      "description": "Colorful data charts and graphs for a visualization dashboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1744782211816-c5224434614f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGF0YSUyMGNoYXJ0fGVufDB8fHx8MTc2NDI0OTc5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data chart"
+    }
+  ]
 }
